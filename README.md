@@ -3,7 +3,8 @@
 > **One-sentence wedge:** STRIKE turns any live Solana perpetual (115 Phoenix markets across crypto, US equities, commodities & pre-IPO) into an oracle-resolved binary barrier market on PREDICT's pm-AMM — priced continuously against $\Phi(d_2)$ perp-implied probabilities, with one-tap wick-liquidation hedging and fail-closed coherence arbitrage.
 
 - **Hackathon:** Solana Foundation — Perps & Prediction Markets (`hackathons.solana.com/hackathons/perps-and-prediction-markets`)
-- **Live Demo (1-Tap Auto-Funded Devnet Burner):** _Deploying to Vercel..._
+- **Live Demo (1-Tap Auto-Funded Devnet Burner):** [https://strike-solana.vercel.app](https://strike-solana.vercel.app)
+- **GitHub Repository:** [https://github.com/xharshvardhan/strike-solana](https://github.com/xharshvardhan/strike-solana)
 - **Solana Devnet Program (PREDICT pm-AMM):** [`GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y`](https://solscan.io/account/GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y?cluster=devnet)
 - **Verified Devnet Solscan Proof (Auto-Funded Burner Faucet):** [`3vqX5LTS5z...7pabNn`](https://solscan.io/tx/3vqX5LTS5znikFeZs9EMdwzsMupwhy2PCEXLojry4ATNjGpd9sydd9S2LzGVT7sfo1xFhuWr3m9QfwZPh37pabNn?cluster=devnet) · Live sampled SOL pool: [`7AdFzEqPCu...re8vd`](https://solscan.io/account/7AdFzEqPCuGn8BzqEX4aCwLzbsoY11wgte9y7Tjre8vd?cluster=devnet)
 
