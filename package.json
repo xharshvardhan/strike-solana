@@ -1,0 +1,28 @@
+{
+  "name": "strike-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "STRIKE — Perp-Implied Binary Barrier Markets, Liquidation Shield & Oracle-Resolved pm-AMM on Solana",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:packages": "npm run build --workspace=@strike/quant && npm run build --workspace=@strike/data && npm run build --workspace=@strike/chain",
+    "build": "npm run build:packages && npm run build --workspace=@strike/web",
+    "typecheck": "npm run typecheck --workspace=@strike/quant && npm run typecheck --workspace=@strike/data && npm run typecheck --workspace=@strike/chain && npm run typecheck --workspace=@strike/web",
+    "test": "vitest run",
+    "test:live": "RUN_LIVE_TESTS=1 vitest run",
+    "dev": "npm run dev --workspace=@strike/web",
+    "verify:e2e": "node scripts/verify-e2e.mjs"
+  },
+  "overrides": {
+    "@solana/web3.js": "^1.98.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}
